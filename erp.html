@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Timetable</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        .breadcrumb {
+            background-color: #e8e8e8;
+            padding: 8px 15px;
+            font-size: 14px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .breadcrumb a {
+            color: #337ab7;
+            text-decoration: none;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        .breadcrumb-separator {
+            margin: 0 8px;
+            color: #999;
+        }
+
+        .header {
+            background-color: #6b4c57;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .info-text {
+            padding: 10px 15px;
+            font-size: 14px;
+            color: #333;
+        }
+
+        .timetable-container {
+            margin: 0 15px;
+            overflow-x: auto;
+        }
+
+        .timetable {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            font-size: 12px;
+        }
+
+        .timetable th,
+        .timetable td {
+            border: 1px solid #ddd;
+            padding: 8px 4px;
+            text-align: center;
+            vertical-align: top;
+            min-width: 80px;
+        }
+
+        .timetable th {
+            background-color: #f8f9fa;
+            font-weight: bold;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .day-header {
+            background-color: #f8f9fa;
+            font-weight: bold;
+            text-align: center;
+            width: 60px;
+            position: sticky;
+            left: 0;
+            z-index: 5;
+        }
+
+        .timetable tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .timetable tr:nth-child(odd) {
+            background-color: #ffffff;
+        }
+
+        .course-cell {
+            font-size: 11px;
+            line-height: 1.2;
+        }
+
+        .empty-cell {
+            color: #999;
+        }
+
+        .time-header {
+            background-color: #f8f9fa;
+            font-weight: bold;
+            min-width: 40px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="breadcrumb">
+        <a href="#">Home</a>
+        <span class="breadcrumb-separator">></span>
+        <span>Academic Timetable</span>
+    </nav>
+
+    <header class="header">
+        Academic Timetable
+    </header>
+
+    <div class="info-text">
+        Showing 1-6 of 6 items
+    </div>
+
+    <div class="timetable-container">
+        <table class="timetable">
+            <thead>
+                <tr>
+                    <th class="day-header">Day</th>
+                    <th class="time-header">1</th>
+                    <th class="time-header">2</th>
+                    <th class="time-header">3</th>
+                    <th class="time-header">4</th>
+                    <th class="time-header">5</th>
+                    <th class="time-header">6</th>
+                    <th class="time-header">7</th>
+                    <th class="time-header">8</th>
+                    <th class="time-header">9</th>
+                    <th class="time-header">10</th>
+                    <th class="time-header">11</th>
+                    <th class="time-header">12</th>
+                    <th class="time-header">13</th>
+                    <th class="time-header">14</th>
+                    <th class="time-header">15</th>
+                    <th class="time-header">16</th>
+                    <th class="time-header">17</th>
+                    <th class="time-header">18</th>
+                    <th class="time-header">19</th>
+                    <th class="time-header">20</th>
+                    <th class="time-header">21</th>
+                    <th class="time-header">22</th>
+                    <th class="time-header">23</th>
+                    <th class="time-header">24</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="day-header">Mon</td>
+                    <td class="course-cell">24SC2006-L -<br>S-4 -RoomNo-<br>H103</td>
+                    <td class="course-cell">24SC2006-L -<br>S-4 -RoomNo-<br>H103</td>
+                    <td class="course-cell">24AD2103-P -<br>S-4 -RoomNo-<br>HC-14C</td>
+                    <td class="course-cell">24AD2103-P -<br>S-4 -RoomNo-<br>HC-14C</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="course-cell">24AD2001-P -<br>S-5 -RoomNo-<br>HC-15D</td>
+                    <td class="course-cell">24AD2001-P -<br>S-5 -RoomNo-<br>HC-15D</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                </tr>
+                <tr>
+                    <td class="day-header">Tue</td>
+                    <td class="course-cell">24CS2101-P -<br>S-1 -RoomNo-<br>HC-15A</td>
+                    <td class="course-cell">24CS2101-P -<br>S-1 -RoomNo-<br>HC-15A</td>
+                    <td class="course-cell">24MT2019-L -<br>S-5 -RoomNo-<br>H-107</td>
+                    <td class="course-cell">24MT2019-L -<br>S-5 -RoomNo-<br>H-107</td>
+                    <td class="course-cell">24SC2006-L -<br>S-4 -RoomNo-<br>H103</td>
+                    <td class="empty-cell">-</td>
+                    <td class="course-cell">24SC2006-S -<br>S-4 -RoomNo-<br>H103</td>
+                    <td class="course-cell">24SC2006-S -<br>S-4 -RoomNo-<br>H103</td>
+                    <td class="course-cell">24AD2001-L -<br>S-5 -RoomNo-<br>H-107</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                </tr>
+                <tr>
+                    <td class="day-header">Wed</td>
+                    <td class="course-cell">24AD2001-L -<br>S-5 -RoomNo-<br>H-206</td>
+                    <td class="course-cell">24AD2001-L -<br>S-5 -RoomNo-<br>H-206</td>
+                    <td class="course-cell">24CS2101-L -<br>S-1 -RoomNo-<br>H-003</td>
+                    <td class="course-cell">24CS2101-L -<br>S-1 -RoomNo-<br>H-003</td>
+                    <td class="course-cell">24SDCS01-L -<br>S-4 -RoomNo-<br>H103</td>
+                    <td class="empty-cell">-</td>
+                    <td class="course-cell">24UC0022-P -<br>S-5 -RoomNo-<br>H-107</td>
+                    <td class="course-cell">24UC0022-P -<br>S-5 -RoomNo-<br>H-107</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                </tr>
+                <tr>
+                    <td class="day-header">Thu</td>
+                    <td class="course-cell">24SDCS01-S -<br>S-4 -RoomNo-<br>HC-15A</td>
+                    <td class="course-cell">24SDCS01-S -<br>S-4 -RoomNo-<br>HC-15A</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="course-cell">24SDCS01-S -<br>S-4 -RoomNo-<br>HC-15A</td>
+                    <td class="course-cell">24SDCS01-S -<br>S-4 -RoomNo-<br>HC-15A</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                </tr>
+                <tr>
+                    <td class="day-header">Fri</td>
+                    <td class="course-cell">24AD2103-L -<br>S-4 -RoomNo-<br>H103</td>
+                    <td class="course-cell">24AD2103-L -<br>S-4 -RoomNo-<br>H103</td>
+                    <td class="course-cell">24MT2019-T -<br>S-5 -RoomNo-<br>H-107</td>
+                    <td class="course-cell">24MT2019-T -<br>S-5 -RoomNo-<br>H-107</td>
+                    <td class="course-cell">24CS2101-L -<br>S-1 -RoomNo-<br>H-003</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="course-cell">24SP2116-S -<br>S-1 -RoomNo-<br>H-004</td>
+                    <td class="course-cell">24SP2116-S -<br>S-1 -RoomNo-<br>H-004</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                </tr>
+                <tr>
+                    <td class="day-header">Sat</td>
+                    <td class="course-cell">23UC0013-S -<br>S-4 -RoomNo-<br>H103</td>
+                    <td class="course-cell">23UC0013-S -<br>S-4 -RoomNo-<br>H103</td>
+                    <td class="course-cell">24SC2006-P -<br>S-4 -RoomNo-<br>HC-14C</td>
+                    <td class="course-cell">24SC2006-P -<br>S-4 -RoomNo-<br>HC-14C</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="course-cell">24AD2103-L -<br>S-4 -RoomNo-<br>H101</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                    <td class="empty-cell">-</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
